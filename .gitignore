@@ -1,0 +1,32 @@
+# Private alert credentials (keep local; use config/alerts.example.json as template)
+config/alerts.json
+
+# Local live-service runtime state & logs (auto-created when running START_FLOODGUARD.bat)
+08_results/live/
+
+# Python caches & virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# Archived previous version (superseded by 24 Oct 2026 final release)
+_previous_version_21Oct2026/
+
+# Heavy raw satellite rasters & per-scene Stage 2 parquet training tables (~506 MB)
+# Regenerable via Google Earth Engine & scripts/stage2/build_training_table.py (see docs/HOW_TO_RUN.md)
+01_raw/spatial/events/
+01_raw/spatial/gee_downloads/
+01_raw/spatial/*.tif
+01_raw/river/
+06_features/stage2_events/
+06_features/stage2_grid.tif
